@@ -112,8 +112,10 @@ Questo modulo è per l'analitica dei dati.
 Produce eventi solo usando le API/policy di **Compliance** (es. “dammi un ID pseudonimo per quest’utente”).
 **Telemetry** non deve “inventarsi” da sola come offuscare; esegue le regole di Compliance.
 
-## SearchDiscovery
+## Discovery
 La responsabilità di questo modulo è gestire:
 La ricerca di luoghi e punti d'interesse, nonché gli eventi
+
+Questo modulo viene alimentato dagli eventi dei moduli (Content + GeoPlaces + Experiences)
 
 Questo modulo agisce come Facade di ricerca e discovery trasversale (Content + GeoPlaces + Experiences)
